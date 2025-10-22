@@ -1,0 +1,8 @@
+# Redirigir todas las peticiones a la carpeta public
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Redirigir al folder public si no estamos ya en él
+    RewriteCond %{REQUEST_URI} !^/public/
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>

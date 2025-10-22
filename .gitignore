@@ -1,0 +1,26 @@
+# Archivos de configuración sensibles
+.env
+config/database.php
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Directorios de dependencias
+/vendor/
+/node_modules/
+
+# Archivos de IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Archivos de logs
+*.log
+/logs/
+
+# Archivos temporales
+/tmp/
+/temp/
